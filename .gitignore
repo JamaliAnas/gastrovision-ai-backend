@@ -1,0 +1,15 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# Test and local data
+.pytest_cache/
+storage/
+*.db
+
+# OS files
+Thumbs.db
+.DS_Store
